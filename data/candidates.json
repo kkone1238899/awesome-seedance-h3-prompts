@@ -774,5 +774,13 @@
     "stars": 376,
     "updated_at": "2026-11-27",
     "discovered": "2026-11-27"
+  },
+  {
+    "full_name": "AbrahamPaulJ/nightmare-mobile",
+    "url": "https://github.com/AbrahamPaulJ/nightmare-mobile",
+    "description": "On-device, ComfyUI-style node graph for image/video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS I",
+    "stars": 337,
+    "updated_at": "2026-11-29",
+    "discovered": "2026-11-29"
   }
 ]
