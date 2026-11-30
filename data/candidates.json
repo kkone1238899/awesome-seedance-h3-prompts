@@ -782,5 +782,37 @@
     "stars": 337,
     "updated_at": "2026-11-29",
     "discovered": "2026-11-29"
+  },
+  {
+    "full_name": "MemeCalculate/moyin-creator",
+    "url": "https://github.com/MemeCalculate/moyin-creator",
+    "description": "AI 影视生产级工具 | 支持 Seedance 2.5| 剧本到成片全流程批量化 | AI-powered film production tool with Seedance 2.5 support",
+    "stars": 4896,
+    "updated_at": "2026-11-30",
+    "discovered": "2026-11-30"
+  },
+  {
+    "full_name": "JGRFW/comfyui-AICG3D",
+    "url": "https://github.com/JGRFW/comfyui-AICG3D",
+    "description": "短剧工作台 | 无限时长视频的 MiniMax H3 工作流 | ComfyUI 本地短剧与长视频生成插件 | 2026-11-30：未授权的社区提示词模板库 prompt_presets 已移除，详见 THIRD_PARTY_NOTICES.md 第5节",
+    "stars": 744,
+    "updated_at": "2026-11-30",
+    "discovered": "2026-11-30"
+  },
+  {
+    "full_name": "nihui/h3-ncnn-vulkan",
+    "url": "https://github.com/nihui/h3-ncnn-vulkan",
+    "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+    "stars": 587,
+    "updated_at": "2026-11-30",
+    "discovered": "2026-11-30"
+  },
+  {
+    "full_name": "perfectgf/lora-dataset-studio",
+    "url": "https://github.com/perfectgf/lora-dataset-studio",
+    "description": "Free local AI studio for images and video: create and edit images, make video clips, upscale, remove backgrounds, build datasets and train LoRAs with Krea 2, FLUX, Qwen-Image 2.1, Z-Image, SDXL and Mi",
+    "stars": 408,
+    "updated_at": "2026-11-30",
+    "discovered": "2026-11-30"
   }
 ]
