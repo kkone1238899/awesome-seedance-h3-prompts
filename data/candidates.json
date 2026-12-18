@@ -846,5 +846,13 @@
     "stars": 419,
     "updated_at": "2026-12-16",
     "discovered": "2026-12-16"
+  },
+  {
+    "full_name": "knoic/ComfyUI-MiniMaxH3-PrefixStream",
+    "url": "https://github.com/knoic/ComfyUI-MiniMaxH3-PrefixStream",
+    "description": "Streaming Long Video Suite for MiniMax H3 in ComfyUI",
+    "stars": 382,
+    "updated_at": "2026-12-18",
+    "discovered": "2026-12-18"
   }
 ]
