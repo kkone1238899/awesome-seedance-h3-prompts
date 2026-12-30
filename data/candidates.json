@@ -870,5 +870,13 @@
     "stars": 417,
     "updated_at": "2026-12-22",
     "discovered": "2026-12-22"
+  },
+  {
+    "full_name": "LuoJiangYong/muse-video-skill",
+    "url": "https://github.com/LuoJiangYong/muse-video-skill",
+    "description": "AI视频虚拟剧组引擎：44标杆案例×16导演DNA（混合创作）×131电影技法×8角色（导演/编剧/摄影/美术/特效/声音/场记/剪辑）×4席评审（品牌/调度/连贯性/反AI味）→Animatic预演、多模型控制台与剪辑交接，直连下游适配任意Agent｜AI film-crew: 44 cases×16 Director DNAs(mix)×131 craft×8 roles(Dir/Writer",
+    "stars": 652,
+    "updated_at": "2026-12-30",
+    "discovered": "2026-12-30"
   }
 ]
